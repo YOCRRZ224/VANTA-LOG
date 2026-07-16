@@ -6,14 +6,6 @@
   Instantly visualize console output, network requests, fetch/XHR timings, and JS errors — right inside your webpage.
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Under%20Construction-orange?style=for-the-badge&logo=tools" alt="Status">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20Web-brightgreen?style=for-the-badge&logo=android" alt="Platform">
-  <img src="https://img.shields.io/badge/Version-Stable%20Build%20Coming-blueviolet?style=for-the-badge&logo=github" alt="Version">
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge&logo=open-source-initiative" alt="License">
-  <img src="https://img.shields.io/badge/Made%20for-Developers-00ffaa?style=for-the-badge&logo=codeforces" alt="Made for Developers">
-</p>
-
 ---
 
 ## What is VANTA LOG?
