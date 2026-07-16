@@ -19,7 +19,7 @@ Just pure `<script>` magic.
 
 ---
 
-## 🚀 Quick Start (Plug & Play)
+## Quick Start (Plug & Play)
 
 Paste this snippet **right before the closing `</body>` tag** of your project’s `index.html`:
 
