@@ -24,7 +24,7 @@ Just pure `<script>` magic.
 Paste this snippet **right before the closing `</body>` tag** of your project’s `index.html`:
 
 ```html
-<script src="https://rawcdn.githack.com/YOCRRZ224/VANTA-LOG/157405788b4f5c75a381e6d05521bf47ac004353/Vanta-Logv2.js"></script>
+<script src="https://cdn.yocrrz.is-a.dev/raw/yocrrz/vantalog.js"></script>
 ```
 Once added, refresh your site — you’ll see the VANTA LOG panel pop up automatically.
  
